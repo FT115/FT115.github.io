@@ -122,7 +122,7 @@ My detailed resume is linked here ([English CV](/assets/pdf/cv.pdf) · [中文�
 <!-- space -->
 
 <br>
-<div class="row" style="background:#fffdf6; border-left:4px solid #e6b800; border-radius:8px; padding:10px 12px 10px 8px;">
+<div class="row">
     <div class="column" style="display: inline-block; vertical-align: top; width: 25%;">
         <a href="/assets/images/publications/framework.png"><img src="/assets/images/publications/framework.png"></a>
     </div>
@@ -149,8 +149,8 @@ Autonomous UAV-based intelligent inspection framework for rail transit infrastru
                 <b>Journal of Beijing Jiaotong University, 2025</b>
         </p> 
         </div>
-        <p style="display: inline-block; vertical-align: top; margin: 8px 0 0 0;">
-            <span style="display:inline-block; padding:4px 12px; border-radius:12px; background:#fff4d6; border:1px solid #e6b800; color:#9a6f00; font-weight:700; font-size:13px; letter-spacing:0.2px;">🏆 Most Influential Academic Achievement 2026 · BJTU Periodical Center</span>
+        <p style="display: inline-block; vertical-align: top; font-size: 14px; margin: 8px 0 0 0; color: #333;">
+            <b>★ Most Influential Academic Achievement 2026 · BJTU Periodical Center</b>
         </p>
         <br>
         <p style="display: inline-block; vertical-align: top; font-size: 16px; margin-top: 10px;">
