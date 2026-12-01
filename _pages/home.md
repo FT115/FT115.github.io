@@ -122,7 +122,7 @@ My detailed resume is linked here ([English CV](/assets/pdf/cv.pdf) · [中文�
 <!-- space -->
 
 <br>
-<div class="row">
+<div class="row" style="background:#fffdf6; border-left:4px solid #e6b800; border-radius:8px; padding:10px 12px 10px 8px;">
     <div class="column" style="display: inline-block; vertical-align: top; width: 25%;">
         <a href="/assets/images/publications/framework.png"><img src="/assets/images/publications/framework.png"></a>
     </div>
@@ -149,6 +149,9 @@ Autonomous UAV-based intelligent inspection framework for rail transit infrastru
                 <b>Journal of Beijing Jiaotong University, 2025</b>
         </p> 
         </div>
+        <p style="display: inline-block; vertical-align: top; margin: 8px 0 0 0;">
+            <span style="display:inline-block; padding:4px 12px; border-radius:12px; background:#fff4d6; border:1px solid #e6b800; color:#9a6f00; font-weight:700; font-size:13px; letter-spacing:0.2px;">🏆 Most Influential Academic Achievement 2026 · BJTU Periodical Center</span>
+        </p>
         <br>
         <p style="display: inline-block; vertical-align: top; font-size: 16px; margin-top: 10px;">
              <a href="https://research.buaa.edu.cn/en/publications/autonomous-uav-based-intelligent-inspection-framework-for-rail-tr/" style="text-decoration: none; color: blue;">[Paper]</a>
@@ -607,6 +610,7 @@ Autonomous UAV-based intelligent inspection framework for rail transit infrastru
 ## Honors & Competition Awards
 
 <div class="honor-list">
+    <div class="honor-item"><div class="honor-year">2026</div><div class="honor-text">National Scholarship for Doctoral Students, Ministry of Education of China</div></div>
     <div class="honor-item"><div class="honor-year">2024</div><div class="honor-text">Leading Technology Award (Outstanding Achievement), World Internet Conference — "Fully-autonomous UAV Intelligent Inspection Technology and Application for Rail Transit"</div></div>
     <div class="honor-item"><div class="honor-year">2024</div><div class="honor-text">Silver Award, 14th Challenge Cup National College Students' Entrepreneurship Competition Belt and Road International Invitational</div></div>
     <div class="honor-item"><div class="honor-year">2024</div><div class="honor-text">Silver Award, "Qingchuang Beijing" Capital College Students Challenge Cup Entrepreneurship Competition</div></div>
@@ -624,6 +628,8 @@ Autonomous UAV-based intelligent inspection framework for rail transit infrastru
     <p style="margin:0; font-size:15px;"><b style="color:#555;">Journal Reviewer</b></p>
     <div class="reviewer-journals">
         <span class="reviewer-tag">📄 T-ITS</span>
+        <span class="reviewer-tag">📄 TIP</span>
+        <span class="reviewer-tag">📄 RESS</span>
         <span class="reviewer-tag">📄 AEI</span>
         <span class="reviewer-tag">📄 ESWA</span>
     </div>
